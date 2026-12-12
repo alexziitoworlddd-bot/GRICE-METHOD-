@@ -1,0 +1,16 @@
+*{box-sizing:border-box} :root{color-scheme:dark;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:#0c0d15;color:#f4f5fb}
+body{margin:0;background:radial-gradient(ellipse at 50% -10%,#292044 0%,#0c0d15 55%);min-height:100vh}
+header{text-align:center;padding:32px 16px 22px}.eyebrow{font-size:11px;letter-spacing:.25em;color:#5ce1bd;font-weight:800}
+h1{font-size:clamp(44px,12vw,66px);letter-spacing:.1em;margin:7px 0 0;font-weight:900}.sub{font-size:11px;letter-spacing:.17em;color:#a6abc0}
+main{width:min(720px,100%);padding:0 15px 28px;margin:auto}.panel{background:linear-gradient(145deg,#1c1f31,#131522);border:1px solid #30354c;border-radius:19px;padding:18px;margin:14px 0}
+h2{font-size:15px;margin:0 0 14px}.drop{display:flex;flex-direction:column;align-items:center;gap:7px;border:1.5px dashed #68618e;background:#17172a;border-radius:14px;padding:24px 10px;text-align:center;cursor:pointer}
+.plus{font-size:27px;color:#a78bfa}.drop small,.hint,.small{font-size:12px;color:#a6abc0}input[type=file]{display:none}
+.fileinfo{font-size:12px;background:#202337;border-radius:10px;padding:11px;margin-top:10px;overflow-wrap:anywhere}
+video{width:100%;max-height:270px;margin-top:12px;border-radius:12px;background:#05060a}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.grid label{font-size:12px;color:#a6abc0}
+select{display:block;width:100%;margin-top:6px;background:#101321;border:1px solid #30354c;border-radius:10px;color:#f4f5fb;padding:11px;font:inherit;font-size:13px}
+button{width:100%;border:0;border-radius:12px;padding:14px;margin-top:12px;background:linear-gradient(90deg,#8b6cff,#5d9cff);color:white;font-weight:800;font-size:14px}
+button:disabled{opacity:.4}.secondary{background:#292d43}.progress{height:8px;background:#090b13;border-radius:99px;overflow:hidden;margin-top:14px}.progress span{display:block;width:0;height:100%;background:linear-gradient(90deg,#9a7bff,#5ce1bd)}
+#status{min-height:22px;font-size:12px;color:#b8bdd0;line-height:1.5}.result{border:1px solid #28614e;background:#10251f;padding:13px;border-radius:12px;font-size:13px}.result p{color:#bdc8c3}.result a{color:#7be6c4;font-weight:800}
+p{font-size:13px;line-height:1.55;color:#c4c8d8}.hint{margin:13px 0}.small{font-size:11px;color:#d1c7a6}footer{text-align:center;padding:10px 15px 25px;color:#747a91;font-size:11px}
+@media(max-width:460px){.grid{grid-template-columns:1fr}.panel{padding:15px}}
